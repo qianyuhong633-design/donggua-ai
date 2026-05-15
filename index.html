@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>跟冬瓜聊聊</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- 顶部个人简介 -->
+    <header class="header">
+      <div class="header-avatar">🍈</div>
+      <h1 class="header-name">冬瓜</h1>
+      <p class="header-tagline">
+        建筑央企辞职创业 · 副业实战派<br>
+        淘宝虚拟｜基金套利｜港股打新｜币圈空投
+      </p>
+      <div class="header-qrcode">
+        <img src="/images/qrcode.png" alt="公众号二维码" class="qrcode-img">
+        <p class="qrcode-label">扫码关注公众号「阿东副业」</p>
+      </div>
+    </header>
+
+    <!-- 聊天区域 -->
+    <main class="chat-area" id="chatArea">
+      <div class="chat-messages" id="messages">
+        <!-- 开场消息 -->
+        <div class="message message-ai">
+          <div class="message-bubble">
+            嘿，我是冬瓜👋<br><br>
+            之前在央企上班，后来辞职出来自己搞副业。淘宝虚拟、基金套利、港股打新、币圈空投都玩一点。<br><br>
+            有啥想聊的随便问，我知道的都会跟你说～
+          </div>
+        </div>
+      </div>
+
+      <!-- 输入区 -->
+      <div class="chat-input-area">
+        <div class="chat-input-row">
+          <input
+            type="text"
+            id="userInput"
+            class="chat-input"
+            placeholder="输入你想问的..."
+            autocomplete="off"
+            maxlength="500"
+          >
+          <button id="sendBtn" class="send-btn" aria-label="发送">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M2 10L18 2L10 18L9 11L2 10Z" fill="currentColor"/>
+              <path d="M9 11L18 2" stroke="white" stroke-width="1.5"/>
+            </svg>
+          </button>
+        </div>
+        <p class="chat-hint">冬瓜的 AI 分身 · 随时在线 · 随便聊聊</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>
