@@ -83,8 +83,8 @@
 
   function addMessage(role, text) {
     var div = document.createElement('div');
-    div.className = 'message ' + (role === 'user' ? 'message-user' : 'message-ai');
-    div.innerHTML = '<div class="message-bubble">' + renderContent(text) + '</div>';
+    div.className = 'msg ' + (role === 'user' ? 'msg-user' : 'msg-ai');
+    div.innerHTML = '<p class="msg-text">' + renderContent(text) + '</p>';
     messagesEl.appendChild(div);
     chatHistory.push({ role: role === 'user' ? 'user' : 'assistant', content: text });
     while (chatHistory.length > MAX_HISTORY) chatHistory.shift();
@@ -93,9 +93,9 @@
 
   function addTypingIndicator() {
     var div = document.createElement('div');
-    div.className = 'message message-ai';
+    div.className = 'typing-indicator';
     div.id = 'typingIndicator';
-    div.innerHTML = '<div class="message-bubble"><div class="typing-dots"><span></span><span></span><span></span></div></div>';
+    div.innerHTML = '<span></span><span></span><span></span>';
     messagesEl.appendChild(div);
     scrollToBottom();
   }
